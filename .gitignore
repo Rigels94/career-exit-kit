@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+.claude/settings.local.json
+evals/results/
