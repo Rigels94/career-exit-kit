@@ -20,6 +20,12 @@ The plugin never exports, copies, or anonymizes company data, and it declines re
 - **personal-account-migration (개인 계정 이전):** 회사 메일·회사 전화번호·회사 기기에 묶인 개인 계정과 2단계 인증을 개인 수단으로 옮기는 체크리스트를 만듭니다.
 - **company-requests (회사에 요청할 것):** 경력증명서·근로계약서·임금명세서·원천징수영수증 같은 본인 서류를 받는 곳과 기한, 근거 조문을 정리합니다. 서류 요청 글과 포트폴리오 사용 허락 요청 글도 씁니다.
 
+## 쓰는 법
+
+- 하고 싶은 일을 말로 요청하면 Claude가 맞는 스킬을 불러옵니다. 아래 '예시 프롬프트'를 참고하세요.
+- Claude Code에서는 슬래시 명령으로 바로 부를 수 있습니다: `/career-exit-kit:career-case-notes`, `/career-exit-kit:personal-account-migration`, `/career-exit-kit:company-requests`
+- 스킬 하나를 마치면 응답 끝에 나머지 두 스킬을 안내합니다. 마지막 근무일이 정해졌다면 개인 계정 이전부터 하세요. 회사 기기·메일이 있어야 하는 일이 있습니다.
+
 ## 하지 않는 것
 
 - 회사 문서·메신저·티켓·코드·데이터를 내려받거나 옮기거나 익명화하지 않습니다. 이런 요청은 이유를 설명하고 거절합니다.
