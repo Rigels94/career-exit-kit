@@ -31,6 +31,7 @@ The plugin never exports, copies, or anonymizes company data, and it declines re
 - 이 플러그인은 지시문(SKILL.md)과 참고 문서만 담고 있습니다. 실행하는 코드, MCP 서버, 외부 연결이 없습니다.
 - 플러그인은 데이터를 저장하거나 외부로 보내지 않습니다. 대화 내용은 사용 중인 Claude 서비스의 정책을 따릅니다.
 - 회사 자료를 Claude에 붙여 넣는 것만으로도 회사 보안 규정에 걸릴 수 있습니다. 노트는 본인 말로 설명해서 만드세요.
+- 개인정보 처리 안내: [Privacy](https://github.com/Rigels94/career-exit-kit/blob/master/PRIVACY.md)
 
 ## 예시 프롬프트
 
