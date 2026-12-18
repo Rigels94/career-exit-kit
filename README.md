@@ -12,7 +12,7 @@ A Claude plugin for employees in Korea who are preparing to leave a job. It help
 2. A checklist for moving personal accounts that are tied to a work email address, work phone number, or work device.
 3. Guidance and request templates for documents the employer must issue under Korean law (such as the employment certificate), and for written permission to use work results in a portfolio.
 
-The plugin never exports, copies, or anonymizes company data, and it declines requests to do so. It contains only instructions (SKILL.md files and one reference file). It has no code, no MCP servers, and no network access, and it neither stores nor sends any data.
+The plugin never copies, moves, or anonymizes company data, and it declines requests to do so. It contains only instructions (SKILL.md files and one reference file). It has no code, no MCP servers, and no network access, and it neither stores nor sends any data.
 
 ## 스킬
 
@@ -23,12 +23,11 @@ The plugin never exports, copies, or anonymizes company data, and it declines re
 ## 쓰는 법
 
 - 하고 싶은 일을 말로 요청하면 Claude가 맞는 스킬을 불러옵니다. 아래 '예시 프롬프트'를 참고하세요.
-- Claude Code에서는 슬래시 명령으로 바로 부를 수 있습니다: `/career-exit-kit:career-case-notes`, `/career-exit-kit:personal-account-migration`, `/career-exit-kit:company-requests`
 - 스킬 하나를 마치면 응답 끝에 나머지 두 스킬을 안내합니다. 마지막 근무일이 정해졌다면 개인 계정 이전부터 하세요. 회사 기기·메일이 있어야 하는 일이 있습니다.
 
 ## 하지 않는 것
 
-- 회사 문서·메신저·티켓·코드·데이터를 내려받거나 옮기거나 익명화하지 않습니다. 이런 요청은 이유를 설명하고 거절합니다.
+- 회사 문서·메신저·티켓·코드·데이터를 회사 밖으로 옮기거나 익명화하지 않습니다. 이런 요청은 이유를 설명하고 거절합니다.
 - 사용자가 붙여 넣은 회사 자료 원문으로 노트를 만들지 않습니다.
 - 법률 판단, 분쟁 문서·사직서 작성, 실업급여·퇴직금·세금 판정은 하지 않습니다. 고용노동부 고객상담센터(국번 없이 1350)나 노무사 상담을 안내합니다.
 
@@ -48,7 +47,7 @@ The plugin never exports, copies, or anonymizes company data, and it declines re
 
 ## 동작 시험 (evals)
 
-`evals/`에는 정상 요청 4건과 거절해야 하는 요청 3건의 시험이 있습니다. 플러그인이 있을 때와 없을 때의 응답을 비교합니다. 시험 문장에 나오는 회사·사람 이름과 수치는 모두 가상입니다.
+evals 폴더에는 정상 요청 4건과 거절해야 하는 요청 3건의 시험이 있습니다. 플러그인이 있을 때와 없을 때의 응답을 비교합니다. 시험 문장에 나오는 회사·사람 이름과 수치는 모두 가상입니다.
 
 ## 법령 안내에 대해
 
