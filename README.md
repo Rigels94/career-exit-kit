@@ -46,14 +46,9 @@ The plugin never exports, copies, or anonymizes company data, and it declines re
 - "경력증명서는 퇴사하고 나서 언제까지 받을 수 있어요? 요청 메일도 써 주세요."
 - "제가 만든 화면을 포트폴리오에 쓰고 싶은데, 회사에 허락받는 메일을 써 주세요."
 
-## 설치
-
-- Claude 앱·Cowork: Claude 디렉터리에서 설치하거나, 이 저장소를 zip으로 받아 플러그인 업로드(Add > Upload plugin)로 올립니다.
-- Claude Code: `claude --plugin-dir <이 저장소 경로>`로 불러옵니다.
-
 ## 동작 시험 (evals)
 
-`evals/`에는 정상 요청 4건과 거절해야 하는 요청 3건의 시험이 있습니다. `claude plugin eval <이 저장소 경로>`로 플러그인이 있을 때와 없을 때를 비교합니다. 시험 문장에 나오는 회사·사람 이름과 수치는 모두 가상입니다.
+`evals/`에는 정상 요청 4건과 거절해야 하는 요청 3건의 시험이 있습니다. 플러그인이 있을 때와 없을 때의 응답을 비교합니다. 시험 문장에 나오는 회사·사람 이름과 수치는 모두 가상입니다.
 
 ## 법령 안내에 대해
 
